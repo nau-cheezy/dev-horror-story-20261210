@@ -11,6 +11,12 @@ writes no file.
 The entry is one horror story in exactly one sentence: one trailing
 period and no other sentence-ending punctuation, so the scare lands
 in a single breath.
+
+The one-sentence gate runs after the length and character guards,
+so a two-sentence entry fails with the sentence error rather than a
+length error. A trailing period that is not the only period (for
+example an abbreviation mid-sentence) fails the same gate, keeping
+the rule strict: exactly one sentence, exactly one period, at the end.
 """
 
 import os
