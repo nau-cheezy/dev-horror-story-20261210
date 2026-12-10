@@ -1,0 +1,1 @@
+When a production-only bug printed a death certificate for the patient in bed 12 six minutes before he died, Priya opened the print queue and found her name under Printing.
